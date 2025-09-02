@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Definitiva: Ser vs. Estar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            padding-top: 60px; /* Space for the sticky nav */
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card {
+            background-color: white;
+            border-radius: 1.5rem;
+            padding: 2.5rem;
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            transition: transform 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        h2 {
+            font-weight: 900;
+            font-size: 2.25rem;
+            line-height: 2.5rem;
+            color: #1a202c;
+            margin-bottom: 1.5rem;
+            scroll-margin-top: 80px; /* Offset for anchor links */
+        }
+        h3 {
+            font-weight: 700;
+            font-size: 1.5rem;
+            line-height: 2rem;
+            color: #2d3748;
+            margin-bottom: 1rem;
+            border-left: 4px solid #764ba2;
+            padding-left: 1rem;
+        }
+        .example {
+            background-color: #f7fafc;
+            border-left: 4px solid #667eea;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+        .tag {
+            display: inline-block;
+            background-color: #e9d8fd;
+            color: #764ba2;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            font-size: 0.875rem;
+        }
+        .quiz-option {
+            cursor: pointer;
+            padding: 0.75rem 1.5rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 0.75rem;
+            transition: all 0.2s ease;
+        }
+        .quiz-option:hover {
+            background-color: #f7fafc;
+            border-color: #764ba2;
+        }
+        .quiz-option.selected {
+            background-color: #e9d8fd;
+            border-color: #764ba2;
+            color: #5b21b6;
+        }
+        .quiz-option.correct {
+            background-color: #dcfce7;
+            border-color: #22c55e;
+            color: #166534;
+        }
+        .quiz-option.incorrect {
+            background-color: #fee2e2;
+            border-color: #ef4444;
+            color: #991b1b;
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 50;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-700">
+
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-md shadow-md">
+        <div class="container mx-auto px-6">
+            <div class="flex justify-center items-center h-16 overflow-x-auto whitespace-nowrap">
+                <a href="#ser" class="text-gray-600 hover:text-purple-700 px-3 py-2 rounded-md text-sm font-medium">Usos de SER</a>
+                <a href="#estar" class="text-gray-600 hover:text-purple-700 px-3 py-2 rounded-md text-sm font-medium">Usos de ESTAR</a>
+                <a href="#adjetivos" class="text-gray-600 hover:text-purple-700 px-3 py-2 rounded-md text-sm font-medium">Adjetivos</a>
+                <a href="#otros-tiempos" class="text-gray-600 hover:text-purple-700 px-3 py-2 rounded-md text-sm font-medium">Otros Tiempos</a>
+                <a href="#quiz" class="text-gray-600 hover:text-purple-700 px-3 py-2 rounded-md text-sm font-medium">Quiz</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg text-white text-center p-12 md:p-20">
+        <h1 class="text-4xl md:text-6xl font-black mb-4">La Guía Definitiva de SER y ESTAR</h1>
+        <p class="text-lg md:text-xl max-w-3xl mx-auto">Domina la diferencia entre Esencia y Estado, el corazón del español.</p>
+    </header>
+
+    <main class="container mx-auto p-6 md:p-10 max-w-6xl">
+
+        <!-- Conjugaciones Section -->
+        <section class="card mb-12">
+            <h2 id="conjugaciones">Conjugaciones en Presente</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-purple-700">Verbo SER</h3>
+                    <ul class="list-none space-y-2 text-lg">
+                        <li><span class="font-bold w-32 inline-block">Yo</span> soy</li>
+                        <li><span class="font-bold w-32 inline-block">Tú</span> eres</li>
+                        <li><span class="font-bold w-32 inline-block">Él / Ella / Usted</span> es</li>
+                        <li><span class="font-bold w-32 inline-block">Nosotros / -as</span> somos</li>
+                        <li><span class="font-bold w-32 inline-block">Vosotros / -as</span> sois</li>
+                        <li><span class="font-bold w-32 inline-block">Ellos / Ellas / Ustedes</span> son</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-indigo-600">Verbo ESTAR</h3>
+                    <ul class="list-none space-y-2 text-lg">
+                        <li><span class="font-bold w-32 inline-block">Yo</span> estoy</li>
+                        <li><span class="font-bold w-32 inline-block">Tú</span> estás</li>
+                        <li><span class="font-bold w-32 inline-block">Él / Ella / Usted</span> está</li>
+                        <li><span class="font-bold w-32 inline-block">Nosotros / -as</span> estamos</li>
+                        <li><span class="font-bold w-32 inline-block">Vosotros / -as</span> estáis</li>
+                        <li><span class="font-bold w-32 inline-block">Ellos / Ellas / Ustedes</span> están</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- For English Speakers Section -->
+        <section id="para-angloparlantes" class="card mb-12">
+            <h2>Para Angloparlantes: El Reto de "To Be"</h2>
+            <p class="text-lg mb-6">En inglés, el verbo "to be" lo cubre todo. En español, necesitas elegir entre SER y ESTAR para ser preciso. ¡Esta es la diferencia fundamental!</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                     <thead>
+                        <tr class="bg-gray-100">
+                            <th class="p-4 font-bold text-gray-800 rounded-tl-lg">Inglés (To Be)</th>
+                            <th class="p-4 font-bold text-gray-800">Español (La elección correcta)</th>
+                            <th class="p-4 font-bold text-gray-800 rounded-tr-lg">Concepto</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y">
+                        <tr>
+                            <td class="p-4">She <strong>is</strong> a doctor.</td>
+                            <td class="p-4">Ella <strong>es</strong> doctora.</td>
+                            <td class="p-4"><span class="tag">SER</span> Ocupación (esencia)</td>
+                        </tr>
+                         <tr>
+                            <td class="p-4">She <strong>is</strong> at the hospital.</td>
+                            <td class="p-4">Ella <strong>está</strong> en el hospital.</td>
+                            <td class="p-4"><span class="tag" style="background-color: #dbeafe; color: #1e40af;">ESTAR</span> Ubicación (estado)</td>
+                        </tr>
+                         <tr>
+                            <td class="p-4">The apple <strong>is</strong> green.</td>
+                            <td class="p-4">La manzana <strong>es</strong> verde.</td>
+                            <td class="p-4"><span class="tag">SER</span> Color (característica)</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4">The apple <strong>is</strong> green.</td>
+                            <td class="p-4">La manzana <strong>está</strong> verde.</td>
+                            <td class="p-4"><span class="tag" style="background-color: #dbeafe; color: #1e40af;">ESTAR</span> No está madura (condición)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Usos de SER Section -->
+        <section class="card mb-12">
+            <h2 id="ser">Cuándo Usar SER: La Esencia Permanente</h2>
+            <p class="text-lg mb-8">Usa <strong>SER</strong> para hablar de características inherentes, permanentes o que definen a alguien o algo (acrónimo <strong>DOCTOR</strong>).</p>
+            
+            <div>
+                <h3><span class="tag">D</span>escription</h3>
+                <div class="example">
+                    <p>Yo <strong>soy</strong> alto y optimista. / Tú <strong>eres</strong> muy creativa. / Nosotras <strong>somos</strong> hermanas.</p>
+                </div>
+
+                <h3><span class="tag">O</span>ccupation</h3>
+                <div class="example">
+                    <p>Yo <strong>soy</strong> ingeniera. / Mi padre <strong>es</strong> carpintero. / Ellos <strong>son</strong> futbolistas.</p>
+                </div>
+
+                <h3><span class="tag">C</span>haracteristic</h3>
+                 <div class="example">
+                    <p>La película <strong>es</strong> muy interesante. / La mesa <strong>es</strong> de madera.</p>
+                </div>
+                
+                <h3><span class="tag">T</span>ime</h3>
+                <div class="example">
+                    <p>Hoy <strong>es</strong> miércoles. / <strong>Son</strong> las cinco y media.</p>
+                </div>
+
+                <h3><span class="tag">O</span>rigin</h3>
+                <div class="example">
+                    <p>Yo <strong>soy</strong> de Colombia. / Ella <strong>es</strong> japonesa. / Los vasos <strong>son</strong> de cristal.</p>
+                </div>
+
+                <h3><span class="tag">R</span>elationship</h3>
+                 <div class="example">
+                    <p>Laura <strong>es</strong> mi mejor amiga. / Ellos <strong>son</strong> mis padres. / El perro <strong>es</strong> de Juan.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Usos de ESTAR Section -->
+        <section class="card mb-12">
+            <h2 id="estar">Cuándo Usar ESTAR: El Estado Temporal</h2>
+            <p class="text-lg mb-8">Usa <strong>ESTAR</strong> para hablar de estados temporales, condiciones, emociones y ubicación (acrónimo <strong>PLACE</strong>).</p>
+
+            <div>
+                <h3><span class="tag">P</span>osition</h3>
+                <div class="example">
+                    <p>Yo <strong>estoy</strong> sentado en el sofá. / El cuadro <strong>está</strong> colgado.</p>
+                </div>
+                
+                <h3><span class="tag">L</span>ocation</h3>
+                 <div class="example">
+                    <p>Yo <strong>estoy</strong> en el supermercado. / Madrid <strong>está</strong> en España. / Mis llaves <strong>están</strong> sobre la mesa.</p>
+                </div>
+                
+                <h3><span class="tag">A</span>ction (Progresivo)</h3>
+                 <div class="example">
+                    <p>Yo <strong>estoy leyendo</strong>. / Nosotros <strong>estamos aprendiendo</strong>. / Ellas <strong>están hablando</strong>.</p>
+                </div>
+                
+                <h3><span class="tag">C</span>ondition</h3>
+                 <div class="example">
+                    <p>Yo <strong>estoy</strong> enfermo. / La puerta <strong>está</strong> cerrada. / ¡El café <strong>está</strong> muy caliente!</p>
+                </div>
+                
+                <h3><span class="tag">E</span>motion</h3>
+                 <div class="example">
+                    <p>Yo <strong>estoy</strong> muy feliz. / ¿Por qué <strong>estás</strong> tan serio? / Nosotros <strong>estamos</strong> cansados.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Adjectives that change meaning -->
+        <section class="card mb-12">
+            <h2 id="adjetivos">Adjetivos que Cambian de Significado</h2>
+            <p class="text-lg mb-8">¡Atención! Algunos adjetivos tienen significados muy diferentes dependiendo de si se usan con SER o con ESTAR.</p>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-gray-100">
+                            <th class="p-4 font-bold text-gray-800 rounded-tl-lg">Adjetivo</th>
+                            <th class="p-4 font-bold text-gray-800">Con SER (Esencia)</th>
+                            <th class="p-4 font-bold text-gray-800 rounded-tr-lg">Con ESTAR (Estado)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y">
+                        <tr><td class="p-4 font-bold">Listo/a</td><td class="p-4">Ser inteligente. <br><em>(Mi hija <strong>es</strong> muy lista.)</em></td><td class="p-4">Estar preparado/a. <br><em>(¿<strong>Estás</strong> listo para irnos?)</em></td></tr>
+                        <tr><td class="p-4 font-bold">Aburrido/a</td><td class="p-4">Ser alguien que causa aburrimiento. <br><em>(Ese profesor <strong>es</strong> aburrido.)</em></td><td class="p-4">Sentir aburrimiento. <br><em>(<strong>Estoy</strong> aburrido en casa.)</em></td></tr>
+                        <tr><td class="p-4 font-bold">Rico/a</td><td class="p-4">Tener mucho dinero. <br><em>(Él <strong>es</strong> rico.)</em></td><td class="p-4">Tener buen sabor. <br><em>(¡La tarta <strong>está</strong> riquísima!)</em></td></tr>
+                         <tr><td class="p-4 font-bold">Verde</td><td class="p-4">Ser del color verde. <br><em>(El coche <strong>es</strong> verde.)</em></td><td class="p-4">No estar maduro. <br><em>(Este plátano <strong>está</strong> verde.)</em></td></tr>
+                         <tr><td class="p-4 font-bold">Bueno/a</td><td class="p-4">Ser buena persona, buena calidad. <br><em>(Juan <strong>es</strong> bueno.)</em></td><td class="p-4">Estar sano/a, tener buen sabor. <br><em>(La sopa <strong>está</strong> buena.)</em></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <!-- Other tenses -->
+        <section class="card mb-12">
+            <h2 id="otros-tiempos">Más Allá del Presente: Otros Tiempos</h2>
+            <p class="text-lg mb-8">Las reglas de esencia vs. estado se aplican en todos los tiempos verbales. Aquí tienes los más comunes.</p>
+            
+            <!-- Imperfecto -->
+            <div class="mb-10">
+                <h3>Pretérito Imperfecto (descripciones en el pasado)</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-bold text-purple-700 mb-2">SER (era, eras...)</h4>
+                        <div class="example">
+                            <p>De niño, yo <strong>era</strong> muy tímido.</p>
+                            <p>La casa <strong>era</strong> grande y antigua.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-indigo-600 mb-2">ESTAR (estaba, estabas...)</h4>
+                        <div class="example">
+                            <p>Ayer <strong>estaba</strong> muy cansado.</p>
+                            <p>Siempre <strong>estábamos</strong> jugando afuera.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Indefinido -->
+            <div class="mb-10">
+                <h3>Pretérito Indefinido (acciones completadas)</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                     <div>
+                        <h4 class="font-bold text-purple-700 mb-2">SER (fui, fuiste...)</h4>
+                        <div class="example">
+                            <p>La película <strong>fue</strong> un éxito.</p>
+                            <p>Nosotros <strong>fuimos</strong> amigos por años.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-indigo-600 mb-2">ESTAR (estuve, estuviste...)</h4>
+                        <div class="example">
+                            <p><strong>Estuve</strong> en Madrid tres días.</p>
+                            <p>Ellos <strong>estuvieron</strong> enfermos la semana pasada.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Futuro -->
+            <div>
+                <h3>Futuro Simple (predicciones, planes)</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h4 class="font-bold text-purple-700 mb-2">SER (seré, serás...)</h4>
+                        <div class="example">
+                            <p>De mayor, <strong>seré</strong> astronauta.</p>
+                            <p>La fiesta <strong>será</strong> inolvidable.</p>
+                        </div>
+                    </div>
+                     <div>
+                        <h4 class="font-bold text-indigo-600 mb-2">ESTAR (estaré, estarás...)</h4>
+                        <div class="example">
+                            <p>Mañana <strong>estaré</strong> ocupado todo el día.</p>
+                            <p>En 10 minutos <strong>estaremos</strong> listos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Interactive Quiz Section -->
+        <section class="card">
+            <h2 id="quiz">¡Ponte a Prueba!</h2>
+            <p class="text-lg mb-8">Elige la opción correcta para cada frase. ¡A ver cuánto has aprendido!</p>
+            <div id="quiz-container" class="space-y-8">
+                <!-- Preguntas se insertarán aquí con JS -->
+            </div>
+            <div class="flex items-center gap-4 mt-8">
+                <button id="submit-quiz" class="bg-purple-700 text-white font-bold py-3 px-8 rounded-lg hover:bg-purple-800 transition-colors">Corregir</button>
+                <button id="reset-quiz" class="bg-gray-200 text-gray-700 font-bold py-3 px-8 rounded-lg hover:bg-gray-300 transition-colors hidden">Intentar de Nuevo</button>
+            </div>
+            <div id="quiz-results" class="mt-6 text-xl font-bold"></div>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-8 mt-12 bg-gray-200 text-gray-600">
+        <p>Creado con ❤️ para estudiantes de español.</p>
+    </footer>
+
+    <script>
+        const quizContainer = document.getElementById('quiz-container');
+        const submitButton = document.getElementById('submit-quiz');
+        const resetButton = document.getElementById('reset-quiz');
+        const resultsContainer = document.getElementById('quiz-results');
+
+        const questions = [
+            { question: "1. Mi hermano _____ muy alto.", options: ["es", "está"], answer: "es" },
+            { question: "2. Nosotros _____ cansados después del viaje.", options: ["somos", "estamos"], answer: "estamos" },
+            { question: "3. ¿De dónde _____ (tú)?", options: ["eres", "estás"], answer: "eres" },
+            { question: "4. El café _____ sobre la mesa.", options: ["es", "está"], answer: "está" },
+            { question: "5. La película _____ muy aburrida, no me gustó.", options: ["es", "está"], answer: "es" },
+            { question: "6. De niño, mi abuelo _____ un hombre muy alegre.", options: ["era", "estaba"], answer: "era" },
+            { question: "7. Ayer _____ enfermo, por eso no fui a clase.", options: ["fui", "estuve"], answer: "estuve" },
+            { question: "8. La fiesta de cumpleaños _____ en el jardín mañana.", options: ["será", "estará"], answer: "será" }
+        ];
+
+        function buildQuiz() {
+            quizContainer.innerHTML = '';
+            questions.forEach((q, index) => {
+                const questionDiv = document.createElement('div');
+                questionDiv.id = `question-${index}`;
+                
+                const questionText = document.createElement('p');
+                questionText.className = 'text-xl font-bold mb-4';
+                questionText.textContent = q.question;
+                questionDiv.appendChild(questionText);
+
+                const optionsDiv = document.createElement('div');
+                optionsDiv.className = 'flex flex-col md:flex-row gap-4';
+                
+                q.options.forEach(option => {
+                    const optionLabel = document.createElement('div');
+                    optionLabel.className = 'quiz-option';
+                    optionLabel.textContent = option;
+                    optionLabel.dataset.question = index;
+                    optionLabel.dataset.value = option;
+                    optionLabel.addEventListener('click', selectOption);
+                    optionsDiv.appendChild(optionLabel);
+                });
+
+                questionDiv.appendChild(optionsDiv);
+                quizContainer.appendChild(questionDiv);
+            });
+        }
+
+        function selectOption(event) {
+            const selectedLabel = event.target;
+            const questionIndex = selectedLabel.dataset.question;
+            document.querySelectorAll(`.quiz-option[data-question='${questionIndex}']`).forEach(opt => opt.classList.remove('selected'));
+            selectedLabel.classList.add('selected');
+        }
+
+        function checkAnswers() {
+            let score = 0;
+            questions.forEach((q, index) => {
+                const selectedOption = document.querySelector(`.quiz-option[data-question='${index}'].selected`);
+                const allOptions = document.querySelectorAll(`.quiz-option[data-question='${index}']`);
+
+                allOptions.forEach(opt => {
+                    opt.style.pointerEvents = 'none'; // Desactivar clicks
+                });
+
+                if (selectedOption) {
+                    if (selectedOption.dataset.value === q.answer) {
+                        score++;
+                        selectedOption.classList.add('correct');
+                    } else {
+                        selectedOption.classList.add('incorrect');
+                        document.querySelector(`.quiz-option[data-question='${index}'][data-value='${q.answer}']`).classList.add('correct');
+                    }
+                }
+            });
+            resultsContainer.textContent = `Tu puntuación: ${score} de ${questions.length}`;
+            submitButton.classList.add('hidden');
+            resetButton.classList.remove('hidden');
+        }
+
+        function resetQuiz() {
+             resultsContainer.textContent = '';
+             submitButton.classList.remove('hidden');
+             resetButton.classList.add('hidden');
+             buildQuiz(); // Reconstruye el quiz para limpiar estados y re-agregar listeners
+        }
+
+        submitButton.addEventListener('click', checkAnswers);
+        resetButton.addEventListener('click', resetQuiz);
+
+        // Iniciar el quiz al cargar la página
+        buildQuiz();
+    </script>
+
+</body>
+</html>
+
